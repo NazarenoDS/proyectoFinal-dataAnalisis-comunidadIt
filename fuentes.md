@@ -14,7 +14,7 @@ Registrar acá la fecha real de descarga y verificar la licencia antes del Check
 - **OEDE (1):** separador `;`, codificación `latin-1`. Contiene columnas de empleo y salario; este proyecto usa el empleo (y el rubro). La columna de salario se ignora. Verificar en el diccionario de OEDE la definición exacta de "puesto" y la cobertura.
 - **Población (2,3):** la densidad (`puestos cada 1.000 hab.`) usa la población 2022 como denominador. La variación intercensal 2010–2022 se usa como foto de crecimiento poblacional y se compara contra el promedio del país. Las tablas están armadas a mano en `data/processed/` a partir de los cuadros del INDEC; el Censo 2022 es el provisional, falta reemplazarlo o aclararlo con el definitivo.
 - **RIGI (4):** inversión *declarada*, no ejecutada. Usar solo como contexto (1 slide), no como empleo creado.
-- Los archivos crudos se guardan en `data/raw/` y no se commitean (son pesados). Ver `.gitignore`.
+- El archivo de OEDE está incluido en el repo (`data/raw/oede_depto_sector.csv`).
 
 ## Cómo descargar (referencia)
 

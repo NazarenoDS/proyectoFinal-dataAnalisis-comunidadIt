@@ -28,7 +28,7 @@ Detalle completo (links, licencia, fecha de descarga) en [`fuentes.md`](fuentes.
 - **Complemento — INDEC, Censo 2010 y 2022:** población por provincia (2022: resultados provisionales). Sirve para la densidad de empleo y el crecimiento poblacional.
 - **RIGI (opcional, contexto):** proyectos aprobados (inversión declarada), una sola slide.
 
-> Los CSV crudos son pesados y **no se versionan** en el repo (ver `.gitignore`). Se descargan desde los links de [`fuentes.md`](fuentes.md) en `data/raw/`.
+> El archivo principal de OEDE (`data/raw/oede_depto_sector.csv`, ~22 MB) está incluido en el repo. Su fuente y fecha de descarga están en [`fuentes.md`](fuentes.md).
 
 ## Qué hay en este repo
 
@@ -47,7 +47,7 @@ proyecto-final/
 
 La presentación es una página web (`docs/index.html`): se abre en el navegador y se pasa con las flechas ← → (tecla `F` para pantalla completa). Una vez publicado el repo, se ve en GitHub Pages (Settings → Pages → rama `main`, carpeta `/docs`).
 
-El video de la slide 3 se reproduce desde `docs/video.mp4` (archivo local, ignorado por git porque es contenido de terceros). Si no está, la slide muestra un cuadro fijo; para publicarlo, definí `VIDEO_URL` en `docs/index.html` con un link no listado.
+El video de la slide 3 es un fragmento de 86 s de una entrevista a Salvador Di Stéfano (contenido de terceros, incluido solo con fines educativos) y se reproduce desde `docs/video.mp4`.
 
 ## Cómo correr el notebook
 
@@ -61,8 +61,8 @@ source .venv/bin/activate
 # 2. instalar dependencias
 pip install pandas matplotlib seaborn jupyter
 
-# 3. descargar el archivo de OEDE en data/raw/ (ver fuentes.md).
-#    Las tablas de población ya están en data/processed/.
+# 3. los datos ya están en el repo: OEDE en data/raw/ y población en data/processed/
+#    (si faltara el de OEDE, se descarga con el link de fuentes.md)
 
 # 4. abrir el notebook
 jupyter notebook notebook.ipynb

@@ -1,5 +1,6 @@
 # Datos crudos pesados (se descargan con los links de fuentes.md / README)
 data/raw/*.csv
+!data/raw/oede_depto_sector.csv
 data/raw/*.xlsx
 data/raw/*.xls
 data/raw/*.zip
@@ -21,8 +22,6 @@ PLAN_*.md
 # presentación con el video incrustado (pesa ~29 MB; el video es de terceros)
 slides/presentacion_con_video.pptx
 
-# video de terceros: no se sube al repo salvo que lo decidas (ver README)
-docs/video.mp4
 
 # material de trabajo (no es parte de la entrega)
 slides/
