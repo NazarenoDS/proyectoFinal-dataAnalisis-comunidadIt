@@ -89,7 +89,7 @@ svg text{font-family:Geist,"Inter","Segoe UI",system-ui,-apple-system,Arial,sans
     </div>
     <div>
       <div class="video" id="video"></div>
-      <p class="small">Fragmento de 86 s · Salvador Di Stéfano · <span id="vsrc"></span></p>
+      <p class="small">Fragmento de 86 s · Salvador Di Stéfano</p>
     </div>
   </div>
 </section>
@@ -213,7 +213,6 @@ svg text{font-family:Geist,"Inter","Segoe UI",system-ui,-apple-system,Arial,sans
 /* ===== Configuración (editá acá) ===== */
 // Video: pegá un link de YouTube "no listado" (https://www.youtube.com/embed/ID) o la ruta de un archivo (img/video.mp4).
 const VIDEO_URL = "video.mp4";
-const VIDEO_FUENTE = "[agregar fuente/link original]";
 // Si el archivo no está (por ejemplo en la versión publicada), se muestra el cuadro con un aviso.
 /* ===================================== */
 const RANK = [["Formosa", -18.6], ["Tierra del Fuego", -18.1], ["Chaco", -13.3], ["Santa Cruz", -12.4], ["La Rioja", -11.5], ["Santiago del Estero", -9.7], ["San Luis", -9.1], ["Jujuy", -8.6], ["Misiones", -8.2], ["Chubut", -5.8], ["Corrientes", -4.3], ["Catamarca", -4.2], ["Salta", -3.2], ["La Pampa", -2.9], ["Tucumán", -2.9], ["San Juan", -2.7], ["Buenos Aires", -2.5], ["Santa Fe", -2.3], ["Córdoba", -2.1], ["CABA", -1.4], ["Entre Ríos", -1.4], ["Mendoza", -0.4], ["Río Negro", 3.2], ["Neuquén", 10.8]];
@@ -221,7 +220,7 @@ const RUB = {"Neuquén": {"Agricultura, ganaderia y pesca": -0.02, "Comercio": 2
 
 /* Video */
 (function(){
-  const v=document.getElementById('video');document.getElementById('vsrc').textContent=VIDEO_FUENTE;
+  const v=document.getElementById('video');
   if(!VIDEO_URL){v.innerHTML='<img src="img/video_cuadro.jpg" alt="Cuadro del video de Salvador Di Stéfano"><div class="msg">Video pendiente: definí VIDEO_URL al final de este archivo (link no listado o archivo).</div>';}
   else if(/youtube|youtu\.be|vimeo/.test(VIDEO_URL)){v.innerHTML='<iframe src="'+VIDEO_URL+'" allowfullscreen></iframe>';}
   else{v.innerHTML='<video controls preload="metadata" poster="img/video_cuadro.jpg" src="'+VIDEO_URL+'"></video>';
