@@ -1,0 +1,30 @@
+# Datos crudos pesados (se descargan con los links de fuentes.md / README)
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.xls
+data/raw/*.zip
+
+# Entornos y cache
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# notas personales / borradores
+PLAN.md
+PLAN_*.md
+
+# presentación con el video incrustado (pesa ~29 MB; el video es de terceros)
+slides/presentacion_con_video.pptx
+
+# video de terceros: no se sube al repo salvo que lo decidas (ver README)
+docs/video.mp4
+
+# material de trabajo (no es parte de la entrega)
+slides/
+slides_esqueleto.md
+datos_para_hallazgos.md
