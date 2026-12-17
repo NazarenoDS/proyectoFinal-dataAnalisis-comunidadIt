@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Dónde hay futuro laboral en Argentina?</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;800&family=Geist+Mono:wght@500&display=swap">
+<style>
+:root{--dark:#0b0d10;--ink:#0b0d10;--teal:#ff5a1f;--orange:#ff5a1f;--red:#0b0d10;--muted:#5d636d;--tint:#ffffff;--line:#e3e5e9;--gray:#b8bcc4}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#e9ebee;overflow:hidden;font-family:Geist,"Inter","Segoe UI",system-ui,-apple-system,Arial,sans-serif;color:var(--ink)}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:center center}
+.slide{position:absolute;inset:0;background:#fafafa;padding:48px 64px;display:none;overflow:hidden}
+.slide.on{display:block}
+.slide.dark{background:#fafafa;color:var(--ink)}
+h1,h2{font-weight:800;letter-spacing:-.03em;color:var(--dark)}
+
+h2{font-size:40px;line-height:1.08;height:66px;margin-bottom:22px}
+.cards{display:grid;gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px 26px}
+.kicker{color:var(--orange);font-family:"Geist Mono",ui-monospace,Menlo,Consolas,monospace;font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.14em}
+.big{font-weight:800;letter-spacing:-.04em;font-size:62px;line-height:1}
+.good{color:var(--teal)}.bad{color:var(--red)}.warm{color:var(--orange)}
+p,li{font-size:18px;line-height:1.35}
+ul{padding-left:22px}li{margin-bottom:8px}
+.pend{border:1.5px dashed var(--orange);background:#fff3ee;border-radius:8px;padding:14px 20px;font-size:17px;color:var(--muted);display:flex;align-items:center;min-height:70px}
+.pend b{color:var(--orange);margin-right:6px}
+.pend[contenteditable]{outline:none}
+.pend:focus{background:#ffe9e0}
+
+.dato{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px 22px}
+.dato .kicker{margin-bottom:6px}
+.dato li{font-size:16px;margin-bottom:5px}
+.split{display:grid;grid-template-columns:1.45fr 1fr;gap:24px;height:560px}
+.col{display:flex;flex-direction:column;gap:14px}
+svg text{font-family:Geist,"Inter","Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+.video{width:100%;aspect-ratio:16/9;background:#000;border-radius:10px;position:relative;overflow:hidden}
+.video video,.video iframe,.video img{width:100%;height:100%;border:0;display:block;object-fit:cover}
+.video .msg{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.65);color:#fff;padding:8px 14px;font-size:14px}
+.small{font-size:14px;color:var(--muted);margin-top:8px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:10px}
+.steps .n{font-weight:800;letter-spacing:-.03em;font-size:30px;color:var(--orange);margin-bottom:6px}
+.steps p{font-size:16px}
+.num{display:inline-flex;width:44px;height:44px;border-radius:6px;background:var(--ink);color:#fff;font-family:'Geist Mono',ui-monospace,Menlo,Consolas,monospace;font-weight:500;font-size:18px;align-items:center;justify-content:center;flex:none}
+.kpi{display:flex;gap:18px;align-items:flex-start}
+.kpi h3{font-size:22px;color:var(--dark);margin-bottom:4px}
+.kpi .f{color:var(--muted);font-size:15px;margin-bottom:8px}
+#bar{position:fixed;left:0;bottom:0;height:4px;background:#ff5a1f;transition:width .2s}
+#ctr{position:fixed;right:12px;bottom:10px;color:#5d636d;font-size:12px;font-family:"Geist Mono",ui-monospace,Menlo,Consolas,monospace;letter-spacing:.1em}
+#nav{position:fixed;left:12px;bottom:8px;display:flex;gap:6px}
+#nav button{background:#fff;color:#0b0d10;border:1px solid #d4d7dc !important;border:0;border-radius:6px;padding:4px 10px;font-size:14px;cursor:pointer}
+@media print{html,body{overflow:visible;background:#fff}#stage{position:static;transform:none!important;width:auto;height:auto}.slide{display:block!important;position:relative;width:1280px;height:720px;page-break-after:always}#nav,#bar,#ctr{display:none}@page{size:1280px 720px;margin:0}}
+</style>
+</head>
+<body>
+<div id="stage">
+
+<section class="slide dark" id="s1">
+  <div style="margin-top:190px">
+    <p class="kicker" style="margin-bottom:18px">Proyecto final · Data Analysis</p>
+    <h1 style="font-size:76px;line-height:1;max-width:1050px">¿Dónde hay futuro laboral en Argentina?</h1>
+    <p style="font-size:28px;color:var(--muted);margin-top:22px">Empleo privado formal y población en las 24 provincias</p>
+    <p style="font-size:18px;color:var(--muted);margin-top:110px">Proyecto final · Data Analysis con Python · Comunidad IT<br><span class="pend" style="display:inline-flex;min-height:0;padding:4px 12px;margin-top:8px" contenteditable="true"><b>Autor/a:</b> [nombre y apellido]</span></p>
+  </div>
+</section>
+
+<section class="slide" id="s2">
+  <h2>Resumen ejecutivo</h2>
+  <div class="cards" style="grid-template-columns:repeat(3,1fr)">
+    <div class="card"><div class="big good">2 de 24</div><p>provincias crearon empleo privado formal entre mar-2023 y mar-2026</p></div>
+    <div class="card"><div class="big bad">−2,5%</div><p>variación del empleo privado formal en todo el país</p></div>
+    <div class="card"><div class="big good">+10,8%</div><p>Neuquén, la provincia con mayor crecimiento del empleo</p></div>
+  </div>
+  <div class="col" style="margin-top:26px;gap:16px">
+    <div class="pend" contenteditable="true" style="min-height:110px"><b>Hallazgo principal:</b> [completar con tus palabras]</div>
+    <div class="pend" contenteditable="true" style="min-height:110px"><b>Recomendación:</b> [completar con tus palabras]</div>
+  </div>
+</section>
+
+<section class="slide dark" id="s3">
+  <h2>El problema: ¿hay que mudarse para encontrar trabajo?</h2>
+  <div style="display:grid;grid-template-columns:1fr 1.45fr;gap:36px;margin-top:10px">
+    <div>
+      <p style="color:var(--muted);font-size:20px">El economista Salvador Di Stéfano planteó que mucha gente va a tener que moverse a otras provincias a buscar trabajo.</p>
+      <p class="kicker" style="margin-top:26px">Pregunta del proyecto</p>
+      <p style="font-size:28px;font-weight:800;letter-spacing:-.02em;margin-top:8px;line-height:1.15">¿Qué provincias combinan más posibilidades de empleo privado formal y crecimiento poblacional?</p>
+    </div>
+    <div>
+      <div class="video" id="video"></div>
+      <p class="small">Fragmento de 86 s · Salvador Di Stéfano · <span id="vsrc"></span></p>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s4">
+  <h2>Los datos y cómo se trabajaron</h2>
+  <div class="cards" style="grid-template-columns:1fr 1fr">
+    <div class="card"><div class="kicker">Fuente principal</div><h3 style="font-size:24px;color:var(--ink);margin:4px 0 8px">OEDE · Ministerio de Trabajo</h3><p>Empleo asalariado privado registrado por departamento, rubro y mes.<br>~280.000 filas · ene-2019 a mar-2026</p></div>
+    <div class="card"><div class="kicker">Complemento</div><h3 style="font-size:24px;color:var(--ink);margin:4px 0 8px">INDEC · Censo 2010 y 2022</h3><p>Población de las 24 jurisdicciones.<br>Censo 2022: resultados provisionales</p></div>
+  </div>
+  <h3 style="font-size:22px;margin:30px 0 4px;color:var(--dark)">Cómo se prepararon</h3>
+  <div class="steps">
+    <div><div class="n">24%</div><p>de las filas sin dato (s.d.): se excluyeron, no se imputaron</p></div>
+    <div><div class="n">mar-23 vs mar-26</div><p>mismo mes en ambos años, para evitar estacionalidad</p></div>
+    <div><div class="n">24 provincias</div><p>Buenos Aires unificada (GBA + resto); CABA aparte</p></div>
+    <div><div class="n">14,8%</div><p>crecimiento de la población del país: la vara para comparar provincias</p></div>
+  </div>
+</section>
+
+<section class="slide" id="s5">
+  <h2>Cuatro indicadores para comparar provincias</h2>
+  <div class="cards" style="grid-template-columns:1fr 1fr;grid-auto-rows:240px">
+    <div class="card kpi"><span class="num">1</span><div><h3>Variación del empleo</h3><div class="f">empleo mar-2026 / empleo mar-2023 − 1</div><p>¿Dónde se crea o se pierde empleo formal?</p></div></div>
+    <div class="card kpi"><span class="num">2</span><div><h3>Densidad de empleo</h3><div class="f">puestos privados cada 1.000 habitantes</div><p>¿Cuánto empleo formal hay para su población?</p></div></div>
+    <div class="card kpi"><span class="num">3</span><div><h3>Variación de población</h3><div class="f">población 2022 / población 2010 − 1, frente al país</div><p>¿Crece más o menos que el promedio?</p></div></div>
+    <div class="card kpi"><span class="num">4</span><div><h3>Aporte por rubro</h3><div class="f">cambio del rubro / empleo inicial de la provincia</div><p>¿Qué actividades empujan el cambio?</p></div></div>
+  </div>
+</section>
+
+<section class="slide" id="s5b">
+  <h2>El mapa del empleo: dónde subió y dónde bajó</h2>
+  <div style="display:grid;grid-template-columns:440px 1fr;gap:30px;align-items:start">
+    <div id="map" style="height:555px"></div>
+    <div class="col" style="gap:18px;padding-top:10px">
+      <p class="kicker">Variación del empleo privado formal · mar-2023 a mar-2026</p>
+      <div id="legend"></div>
+      <div class="dato"><div class="kicker">Dato</div><ul>
+        <li>Solo Neuquén y Río Negro están en naranja: son las únicas con más empleo que hace tres años</li>
+        <li>Las más oscuras perdieron más: Formosa (−18,6%) y Tierra del Fuego (−18,1%)</li>
+        <li>El mapa muestra el cambio porcentual, no la cantidad de puestos</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s6">
+  <h2>Empleo privado formal: variación mar-2023 a mar-2026</h2>
+  <div class="split">
+    <div id="chart-rank"></div>
+    <div class="col">
+      <div class="dato"><div class="kicker">Dato</div><ul>
+        <li>22 provincias perdieron empleo; 2 lo aumentaron</li>
+        <li>Neuquén +10,8% y Río Negro +3,2%</li>
+        <li>Total país: 6,44 M → 6,28 M de puestos (−2,5%)</li>
+        <li>Mayor caída en puestos: Buenos Aires (−50.851)</li></ul></div>
+      <div class="pend" contenteditable="true" style="min-height:100px"><b>Interpretación:</b> [completar con tus palabras]</div>
+      <div class="pend" contenteditable="true" style="min-height:100px"><b>Conclusión:</b> [completar con tus palabras]</div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s7">
+  <h2>Empleo 2023–2026 vs. población 2010–2022</h2>
+  <div class="split" style="grid-template-columns:1.6fr 1fr">
+    <div><img src="img/empleo_vs_poblacion.png" alt="Dispersión: variación del empleo contra crecimiento de la población respecto del país, por provincia" style="width:100%;border-radius:8px"></div>
+    <div class="col">
+      <div class="dato"><div class="kicker">Dato</div><ul>
+        <li>Todas las provincias ganaron población</li>
+        <li>18 crecieron por encima del país (14,8%) y 6 por debajo</li>
+        <li>Tierra del Fuego: población +50%, empleo −18,1%</li>
+        <li>Neuquén: población +31,8%, empleo +10,8%</li></ul></div>
+      <div class="pend" contenteditable="true" style="min-height:90px"><b>Interpretación:</b> [completar con tus palabras]</div>
+      <div class="pend" contenteditable="true" style="min-height:90px"><b>Conclusión:</b> [completar con tus palabras]</div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s8">
+  <h2>Rubros que explican el cambio en Neuquén y Río Negro</h2>
+  <div class="split">
+    <div id="chart-rub"></div>
+    <div class="col">
+      <div class="dato"><div class="kicker">Dato</div><ul>
+        <li>Neuquén: servicios +4,3 p.p., comercio +2,6, construcción +2,0, industria +1,8</li>
+        <li>Minas y canteras: apenas +0,2 p.p. en Neuquén</li>
+        <li>Río Negro: construcción +1,1, minas +0,7, comercio +0,6</li></ul></div>
+      <div class="pend" contenteditable="true" style="min-height:100px"><b>Interpretación:</b> [completar con tus palabras]</div>
+      <div class="pend" contenteditable="true" style="min-height:100px"><b>Conclusión:</b> [completar con tus palabras]</div>
+    </div>
+  </div>
+</section>
+
+<section class="slide dark" id="s9">
+  <h2>Conclusiones y recomendaciones</h2>
+  <div class="col" style="gap:20px;margin-top:10px">
+    <div class="pend" contenteditable="true" style="min-height:120px;font-size:20px"><b>Qué provincias combinan mejor empleo formal y población:</b> [completar con tus palabras]</div>
+    <div class="pend" contenteditable="true" style="min-height:120px;font-size:20px"><b>Qué provincias piden más cautela:</b> [completar con tus palabras]</div>
+    <div class="pend" contenteditable="true" style="min-height:120px;font-size:20px"><b>Qué le diría a alguien que está por mudarse:</b> [completar con tus palabras]</div>
+  </div>
+</section>
+
+<section class="slide" id="s10">
+  <h2>Qué no dicen estos datos y próximos pasos</h2>
+  <div style="display:grid;grid-template-columns:1.6fr 1fr;gap:36px">
+    <ul>
+      <li style="font-size:21px;margin-bottom:14px">Solo empleo asalariado privado registrado: sin informalidad, empleo público ni monotributo</li>
+      <li style="font-size:21px;margin-bottom:14px">Mide puestos ocupados, no vacantes disponibles</li>
+      <li style="font-size:21px;margin-bottom:14px">Población (2010–2022) y empleo (2023–2026) son ventanas distintas</li>
+      <li style="font-size:21px;margin-bottom:14px">Sin descontar costo de vida: no se compararon sueldos ni alquileres</li>
+      <li style="font-size:21px;margin-bottom:14px">Que una provincia haya crecido no garantiza que siga creciendo</li>
+    </ul>
+    <div class="card"><div class="kicker">Con más tiempo</div><ul style="margin-top:10px">
+      <li>Sumar salarios reales por provincia</li><li>Incorporar informalidad (EPH)</li><li>Mirar departamentos, no solo provincias</li><li>Cruzar con inversiones RIGI</li></ul></div>
+  </div>
+</section>
+
+</div>
+<div id="nav"><button id="prev" aria-label="Anterior">◀</button><button id="next" aria-label="Siguiente">▶</button></div>
+<div id="ctr"></div><div id="bar"></div>
+
+<script>
+/* ===== Configuración (editá acá) ===== */
+// Video: pegá un link de YouTube "no listado" (https://www.youtube.com/embed/ID) o la ruta de un archivo (img/video.mp4).
+const VIDEO_URL = "video.mp4";
+const VIDEO_FUENTE = "[agregar fuente/link original]";
+// Si el archivo no está (por ejemplo en la versión publicada), se muestra el cuadro con un aviso.
+/* ===================================== */
+const RANK = [["Formosa", -18.6], ["Tierra del Fuego", -18.1], ["Chaco", -13.3], ["Santa Cruz", -12.4], ["La Rioja", -11.5], ["Santiago del Estero", -9.7], ["San Luis", -9.1], ["Jujuy", -8.6], ["Misiones", -8.2], ["Chubut", -5.8], ["Corrientes", -4.3], ["Catamarca", -4.2], ["Salta", -3.2], ["La Pampa", -2.9], ["Tucumán", -2.9], ["San Juan", -2.7], ["Buenos Aires", -2.5], ["Santa Fe", -2.3], ["Córdoba", -2.1], ["CABA", -1.4], ["Entre Ríos", -1.4], ["Mendoza", -0.4], ["Río Negro", 3.2], ["Neuquén", 10.8]];
+const RUB = {"Neuquén": {"Agricultura, ganaderia y pesca": -0.02, "Comercio": 2.62, "Construccion": 1.95, "Electricidad, gas y agua": 0.01, "Explotacion de minas y canteras": 0.16, "Industria manufacturera": 1.81, "Servicios": 4.25}, "Río Negro": {"Agricultura, ganaderia y pesca": -0.28, "Comercio": 0.62, "Construccion": 1.11, "Electricidad, gas y agua": 0.07, "Explotacion de minas y canteras": 0.71, "Industria manufacturera": 0.55, "Servicios": 0.39}};
+
+/* Video */
+(function(){
+  const v=document.getElementById('video');document.getElementById('vsrc').textContent=VIDEO_FUENTE;
+  if(!VIDEO_URL){v.innerHTML='<img src="img/video_cuadro.jpg" alt="Cuadro del video de Salvador Di Stéfano"><div class="msg">Video pendiente: definí VIDEO_URL al final de este archivo (link no listado o archivo).</div>';}
+  else if(/youtube|youtu\.be|vimeo/.test(VIDEO_URL)){v.innerHTML='<iframe src="'+VIDEO_URL+'" allowfullscreen></iframe>';}
+  else{v.innerHTML='<video controls preload="metadata" poster="img/video_cuadro.jpg" src="'+VIDEO_URL+'"></video>';
+    v.firstChild.addEventListener('error',()=>{v.innerHTML='<img src="img/video_cuadro.jpg" alt="Cuadro del video"><div class="msg">Video no disponible en esta versión (no se publica el archivo).</div>'},true);}
+})();
+
+/* Gráficos SVG */
+const fmt=v=>{let r=Math.round(v*10)/10;if(r===0)r=0;return r.toFixed(1).replace('.',',')};
+const NS="http://www.w3.org/2000/svg";
+function el(t,a,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e}
+(function(){ // ranking
+  const W=700,H=560,L=150,R=50,T=8,B=30,min=-25,max=15,n=RANK.length,rh=(H-T-B)/n;
+  const x=v=>L+(v-min)/(max-min)*(W-L-R);
+  const s=el('svg',{viewBox:`0 0 ${W} ${H}`,width:'100%',role:'img','aria-label':'Variación del empleo por provincia'});
+  [-20,-10,0,10].forEach(t=>{s.appendChild(el('line',{x1:x(t),x2:x(t),y1:T,y2:H-B,stroke:t==0?'#0b0d10':'#e3e5e9'}));s.appendChild(el('text',{x:x(t),y:H-10,'text-anchor':'middle','font-size':12,fill:'#5d636d'},t+'%'))});
+  RANK.slice().reverse().forEach(([name,v],i)=>{const y=T+i*rh;
+    s.appendChild(el('text',{x:L-8,y:y+rh/2+4,'text-anchor':'end','font-size':13,fill:'#0b0d10'},name));
+    s.appendChild(el('rect',{x:Math.min(x(0),x(v)),y:y+3,width:Math.abs(x(v)-x(0)),height:rh-6,fill:v>=0?'#ff5a1f':'#b8bcc4',rx:2}));
+    s.appendChild(el('text',{x:v>=0?x(v)+5:x(v)-5,y:y+rh/2+4,'text-anchor':v>=0?'start':'end','font-size':12,fill:'#0b0d10'},fmt(v)+'%'));});
+  document.getElementById('chart-rank').appendChild(s);
+})();
+(function(){ // rubros
+  const nice={"Agricultura, ganaderia y pesca":"Agro y pesca","Explotacion de minas y canteras":"Minas y canteras","Construccion":"Construcción","Electricidad, gas y agua":"Electricidad, gas y agua"};
+  const keys=Object.keys(RUB["Neuquén"]).sort((a,b)=>(RUB["Neuquén"][b]+RUB["Río Negro"][b])-(RUB["Neuquén"][a]+RUB["Río Negro"][a]));
+  const W=700,H=540,L=170,R=40,T=30,B=40,min=-1,max=5,gh=(H-T-B)/keys.length;
+  const x=v=>L+(v-min)/(max-min)*(W-L-R);
+  const s=el('svg',{viewBox:`0 0 ${W} ${H}`,width:'100%',role:'img','aria-label':'Aporte por rubro en Neuquén y Río Negro'});
+  [0,1,2,3,4,5].forEach(t=>{s.appendChild(el('line',{x1:x(t),x2:x(t),y1:T,y2:H-B,stroke:t==0?'#0b0d10':'#e3e5e9'}));s.appendChild(el('text',{x:x(t),y:H-22,'text-anchor':'middle','font-size':12,fill:'#5d636d'},t))});
+  s.appendChild(el('text',{x:(L+W-R)/2,y:H-4,'text-anchor':'middle','font-size':12,fill:'#5d636d'},'Aporte a la variación del empleo (puntos porcentuales)'));
+  keys.forEach((k,i)=>{const y=T+i*gh;
+    s.appendChild(el('text',{x:L-10,y:y+gh/2+4,'text-anchor':'end','font-size':14,fill:'#0b0d10'},nice[k]||k));
+    [["Neuquén",'#0b0d10'],["Río Negro",'#ff5a1f']].forEach(([p,c],j)=>{const v=RUB[p][k],bh=(gh-14)/2,by=y+6+j*bh;
+      s.appendChild(el('rect',{x:Math.min(x(0),x(v)),y:by,width:Math.max(1,Math.abs(x(v)-x(0))),height:bh-2,fill:c}));
+      s.appendChild(el('text',{x:v>=0?x(v)+5:x(v)-5,y:by+bh/2+3,'text-anchor':v>=0?'start':'end','font-size':11,fill:'#0b0d10'},fmt(v)))});});
+  [["Neuquén",'#0b0d10'],["Río Negro",'#ff5a1f']].forEach(([p,c],j)=>{s.appendChild(el('rect',{x:L+j*130,y:6,width:14,height:14,fill:c}));s.appendChild(el('text',{x:L+j*130+20,y:18,'font-size':14,fill:'#0b0d10'},p))});
+  document.getElementById('chart-rub').appendChild(s);
+})();
+
+
+(function(){ // mapa
+  const M={"W":302,"H":640,"p":{"CABA":{"d":"M229,245L231,247L229,248L228,247L229,245Z","c":[229,247]},"Neuquén":{"d":"M48,276L49,280L51,280L52,284L55,289L58,290L57,292L58,295L61,296L65,295L68,297L69,300L71,300L73,300L74,301L77,301L78,303L81,304L81,325L83,326L84,331L80,331L76,333L69,341L68,341L65,343L64,345L62,347L55,349L54,351L55,354L53,355L53,358L51,359L51,360L48,361L46,360L44,362L41,362L39,363L37,365L38,368L37,371L34,371L31,370L26,370L25,369L26,369L26,367L24,364L26,362L26,361L25,361L26,358L28,359L29,357L29,356L28,356L26,355L26,352L29,352L28,351L30,349L28,347L28,342L31,343L32,342L31,341L33,337L32,330L37,326L40,327L42,323L39,320L38,314L39,314L37,311L37,310L36,309L37,308L36,305L37,304L37,302L36,298L37,297L38,295L36,292L38,291L37,291L37,290L36,290L37,286L39,287L38,285L38,283L40,283L41,282L41,281L43,282L43,279L45,276L47,277L48,276L48,276Z","c":[52,324]},"San Luis":{"d":"M99,194L109,196L110,195L113,196L115,194L120,194L126,198L127,203L131,203L131,210L130,216L128,219L128,273L105,273L107,257L106,251L103,246L103,242L102,242L103,239L104,239L105,234L101,232L97,225L96,213L97,211L95,207L95,202L94,201L94,194L99,194Z","c":[114,230]},"Santa Fe":{"d":"M190,119L223,119L222,122L220,122L219,124L220,129L218,139L216,141L215,143L213,143L213,145L212,146L211,155L212,158L211,163L210,163L211,172L206,180L206,182L204,183L203,186L201,188L201,189L199,191L196,191L196,195L195,196L196,198L195,203L194,206L195,214L198,218L201,219L202,221L199,225L199,228L192,226L180,242L162,242L176,218L179,216L178,211L177,210L176,209L177,208L177,206L175,202L172,199L173,196L172,191L173,189L178,172L173,167L180,119L190,119Z","c":[191,172]},"La Rioja":{"d":"M76,116L78,117L78,120L80,120L80,121L82,121L83,123L86,122L87,127L89,125L97,127L99,124L106,125L107,131L109,133L109,136L113,138L117,142L117,144L119,144L123,160L118,178L118,194L115,194L113,196L110,195L109,196L104,194L98,185L98,176L92,168L91,164L84,156L82,156L81,154L78,151L71,151L71,150L70,151L69,151L70,145L69,142L71,141L70,138L71,136L67,134L64,127L63,128L60,127L61,126L62,123L63,124L66,119L67,119L67,118L68,116L72,115L73,116L76,116L76,114L76,116Z","c":[97,152]},"Catamarca":{"d":"M77,65L86,66L101,66L106,68L106,69L107,69L107,70L106,74L105,75L102,76L102,81L106,84L107,88L109,89L111,84L113,85L112,93L114,93L117,95L116,98L117,99L113,105L115,107L116,113L117,114L117,117L118,115L119,116L120,119L121,120L124,117L127,118L128,129L128,131L127,131L128,133L130,134L131,136L132,143L133,144L132,145L133,147L133,150L130,150L131,155L127,159L123,160L119,144L117,144L117,142L113,138L109,136L109,133L107,131L106,125L99,124L97,127L89,125L87,127L86,122L83,123L82,121L80,121L80,120L77,120L78,117L77,116L76,114L76,116L73,116L72,115L68,116L68,112L70,110L70,109L70,109L71,106L72,106L71,105L72,103L73,102L74,102L76,104L76,102L77,103L77,101L78,102L80,101L80,100L80,99L75,90L76,87L79,84L77,75L75,70L76,69L77,65Z","c":[100,107]},"Tucumán":{"d":"M124,82L125,83L126,84L129,85L129,87L131,87L133,85L137,85L137,94L136,94L136,96L134,97L132,106L130,107L129,117L127,117L127,118L124,117L121,120L120,119L118,115L117,117L115,110L115,107L113,105L117,99L116,98L117,95L114,93L112,93L112,90L113,85L119,88L119,83L123,83L124,82Z","c":[124,99]},"Chaco":{"d":"M170,45L173,46L173,47L176,47L177,48L177,48L178,49L179,48L184,54L187,55L188,58L191,62L196,64L196,65L198,65L199,68L200,68L201,70L202,71L203,74L204,74L206,76L211,81L211,84L212,83L212,84L214,84L215,88L219,87L219,88L221,88L225,93L226,92L227,94L229,97L230,97L230,98L228,100L228,101L228,101L228,102L226,103L226,104L227,105L227,106L224,108L223,110L224,115L223,121L223,119L180,119L180,74L154,74L170,50L170,45Z","c":[194,88]},"Formosa":{"d":"M171,13L172,15L172,16L172,16L172,18L175,22L175,24L180,29L182,29L183,31L185,32L189,35L191,39L196,41L197,42L198,42L201,43L205,43L214,49L216,52L219,54L226,59L229,59L231,62L233,60L234,62L236,62L236,63L238,63L240,65L240,68L243,70L242,72L242,74L241,73L241,74L240,74L239,76L239,76L239,78L238,80L238,81L234,85L234,85L233,89L233,93L232,93L232,95L231,97L231,98L229,97L227,94L226,92L225,93L221,88L219,88L219,87L215,88L214,84L212,84L212,83L211,84L211,81L206,76L204,74L203,74L202,71L201,70L200,68L199,68L198,65L196,65L196,64L191,62L188,58L187,55L184,54L179,48L178,49L177,48L177,48L176,47L173,47L173,46L170,45L170,44L170,45L171,13Z","c":[207,60]},"Santa Cruz":{"d":"M91,466L90,470L93,476L98,479L103,485L112,487L116,486L119,489L119,495L117,499L115,499L110,502L117,500L117,502L118,503L116,503L115,505L116,506L113,507L110,510L110,511L108,511L107,512L103,513L101,516L98,517L96,520L91,524L90,527L88,529L89,530L87,531L89,531L89,528L90,528L90,529L88,539L86,543L82,545L79,545L75,538L76,541L70,543L76,542L77,544L79,546L71,549L68,554L67,560L62,564L67,562L70,573L67,574L64,573L60,574L64,573L67,575L70,574L74,581L79,587L78,589L78,588L72,587L66,584L62,584L54,581L24,581L25,580L24,579L22,576L19,575L19,573L17,573L19,571L19,569L18,568L20,567L18,564L18,562L20,563L20,560L18,557L19,555L16,554L15,556L13,555L8,558L5,559L4,557L6,556L4,555L3,552L2,552L1,549L0,548L1,544L-0,543L2,538L1,537L2,535L0,534L2,531L2,530L1,529L1,527L8,529L7,529L6,527L9,522L12,523L16,520L15,514L17,514L18,512L18,511L20,511L20,510L19,509L18,506L17,505L17,504L16,503L17,501L16,499L17,499L17,498L19,496L19,494L24,491L23,489L26,489L26,488L24,486L26,485L24,484L24,481L26,481L29,479L27,472L28,471L25,468L28,467L29,466L91,466Z","c":[55,520]},"Chubut":{"d":"M88,389L129,389L132,392L138,393L136,397L138,397L140,397L143,397L144,396L144,394L139,393L147,390L149,391L151,395L151,400L150,404L143,406L141,404L142,401L138,398L135,398L131,401L129,403L132,405L138,407L140,407L140,408L130,413L129,416L125,421L125,426L126,427L126,428L127,428L125,431L127,434L125,436L126,437L124,437L124,439L123,438L119,441L119,444L122,445L121,446L121,447L119,448L117,447L116,447L112,446L111,448L109,447L107,448L107,449L108,450L106,449L107,451L100,452L94,459L94,462L93,462L91,466L29,466L29,464L27,463L27,457L32,456L31,454L32,454L34,453L34,451L31,449L30,446L27,445L26,446L23,445L23,442L25,443L27,442L29,442L32,441L34,443L36,442L36,439L37,439L38,438L36,436L33,435L27,435L26,432L27,431L26,429L27,429L29,426L27,424L27,423L30,421L28,420L27,418L26,419L26,417L25,417L25,414L28,414L28,412L25,410L22,406L22,403L21,402L24,398L23,397L22,396L21,392L23,391L25,392L27,392L28,391L27,389L88,389Z","c":[76,423]},"Mendoza":{"d":"M52,212L52,208L53,208L54,207L56,207L57,207L59,206L58,203L60,201L60,199L63,198L64,198L66,196L67,196L69,199L70,199L70,203L74,203L77,201L77,199L80,199L81,198L82,199L84,198L85,198L87,201L92,201L92,202L95,203L95,207L97,211L96,213L98,225L101,232L105,234L104,239L103,239L102,242L103,242L103,246L106,251L107,257L105,273L80,273L80,277L81,277L80,304L78,303L77,301L74,301L73,300L71,300L69,300L68,297L65,295L61,296L58,295L57,292L58,290L55,289L52,284L51,280L49,280L48,279L48,275L48,274L48,273L49,272L48,272L49,270L48,269L48,266L48,264L48,264L47,263L48,260L45,259L46,258L48,257L49,254L50,250L49,249L51,248L52,244L54,243L54,240L54,240L55,241L57,239L56,237L57,235L55,234L56,233L56,231L56,226L58,222L55,220L54,222L53,221L53,217L54,216L54,214L52,212Z","c":[76,247]},"Entre Ríos":{"d":"M227,161L233,164L234,166L235,166L235,169L239,172L239,173L239,176L237,176L238,178L236,185L235,186L236,188L235,192L233,194L234,196L233,200L234,201L233,205L235,216L230,219L229,225L228,227L231,236L229,235L226,236L221,232L217,231L217,230L214,230L213,228L211,229L211,228L209,227L208,226L205,224L201,220L201,219L199,219L197,216L194,206L195,203L196,197L195,196L196,194L195,193L196,191L199,191L201,189L201,188L203,186L204,183L205,182L206,180L210,175L211,172L210,166L211,164L212,166L212,164L217,165L220,162L223,163L227,161Z","c":[218,198]},"San Juan":{"d":"M53,165L56,165L56,162L57,161L55,160L56,153L54,145L55,144L55,142L57,141L59,127L63,128L64,127L67,134L71,136L70,138L71,141L69,142L70,145L69,151L70,151L71,150L71,151L78,151L81,154L82,156L84,156L91,164L92,168L98,176L98,185L100,189L102,189L103,193L105,195L97,193L96,194L94,194L94,201L95,202L96,204L92,202L92,201L87,201L85,198L84,198L82,199L81,198L80,199L77,199L77,201L74,203L70,203L70,199L69,199L67,196L66,196L64,198L63,198L60,199L60,201L58,203L59,206L56,207L54,207L53,208L52,205L50,205L51,203L49,202L49,199L48,197L50,197L51,196L50,194L47,193L45,186L47,180L47,179L48,180L49,178L50,178L49,176L50,170L52,166L52,165L53,165Z","c":[71,175]},"Jujuy":{"d":"M112,-0L114,1L114,3L116,3L119,6L127,6L125,16L126,17L125,18L126,22L129,24L129,28L131,29L132,33L135,32L137,33L138,36L140,33L143,33L143,47L141,50L139,50L135,54L132,52L131,54L129,53L127,51L125,52L120,50L119,44L115,42L115,33L112,31L109,37L109,44L107,47L102,44L101,42L100,42L96,37L100,23L97,20L99,17L99,14L103,12L103,9L110,6L112,-0Z","c":[118,29]},"Santiago del Estero":{"d":"M170,74L180,74L180,119L173,167L173,165L167,165L166,163L167,159L165,159L165,158L163,157L163,155L153,153L153,152L149,152L148,150L147,151L146,151L145,149L141,148L133,150L133,147L132,145L133,144L132,143L131,136L130,134L128,133L127,131L128,131L128,129L127,118L127,117L129,117L130,107L132,106L134,97L136,96L136,94L137,94L137,86L141,75L145,76L145,75L153,75L154,74L170,74Z","c":[156,115]},"Río Negro":{"d":"M81,304L88,305L89,308L86,312L87,313L88,313L90,316L91,317L97,316L97,319L105,322L106,324L105,325L107,326L110,327L113,326L119,328L121,327L124,328L128,327L139,329L145,331L146,333L148,334L148,333L149,335L152,337L154,337L154,364L157,364L161,366L163,370L158,373L148,373L143,370L144,370L142,370L137,367L132,366L131,366L132,365L132,366L134,366L133,365L133,365L130,364L131,365L128,366L127,369L128,374L130,380L129,389L27,389L27,386L27,385L25,381L27,381L26,378L25,376L25,374L26,375L25,373L27,371L26,370L31,370L34,371L37,371L38,368L37,365L39,363L41,362L44,362L46,360L48,361L51,360L51,359L53,358L53,355L55,354L54,351L55,349L62,347L64,345L65,343L68,341L69,341L76,333L80,331L84,331L83,326L81,325L81,304Z","c":[96,358]},"Corrientes":{"d":"M251,110L253,112L255,112L256,111L255,109L257,109L260,112L262,108L266,106L265,109L269,115L269,118L270,121L272,122L270,124L271,126L271,128L268,126L268,129L266,129L266,131L263,134L262,135L260,140L257,141L256,146L252,151L247,155L246,158L244,160L241,161L241,165L238,168L239,172L235,169L235,166L234,166L233,164L232,163L230,163L227,161L223,163L220,162L217,165L212,164L212,166L210,163L211,163L212,158L211,155L212,146L213,145L213,143L215,143L216,141L218,139L220,129L219,124L220,122L222,122L223,120L224,115L223,110L224,108L228,105L236,105L238,106L239,107L241,107L243,109L246,108L248,109L251,110ZM252,108L255,110L255,111L254,112L251,110L252,108ZM243,108L245,108L244,109L243,108ZM256,111L254,111L255,110L256,111Z","c":[239,134]},"Misiones":{"d":"M295,72L295,74L295,73L296,73L297,74L297,74L299,74L299,80L302,85L300,93L302,99L300,101L300,102L300,101L300,103L297,103L295,106L294,105L292,109L291,108L291,109L290,108L289,110L288,109L287,111L286,110L286,111L285,112L284,111L282,115L280,115L281,117L280,117L279,117L278,117L276,119L275,121L274,121L273,123L273,122L272,122L269,118L269,115L265,109L266,107L268,107L270,109L273,107L272,104L273,102L275,102L276,100L279,99L279,98L282,96L282,94L284,94L284,91L286,90L286,86L287,85L286,81L287,81L288,78L287,75L288,75L288,73L290,75L291,73L292,72L293,73L293,73L294,73L293,72L295,71L295,72Z","c":[287,98]},"Salta":{"d":"M145,6L146,4L149,4L150,5L150,4L163,4L163,7L166,9L166,10L168,11L170,13L170,13L170,50L153,75L145,75L145,76L141,75L138,85L133,85L131,87L129,87L129,85L126,84L125,83L124,82L123,83L119,83L119,88L114,86L112,84L109,89L107,88L106,84L102,80L102,76L105,75L106,74L107,70L107,69L106,69L106,68L101,66L86,66L77,65L79,64L78,60L76,58L77,54L78,54L78,52L80,52L80,50L95,43L96,37L100,42L101,42L102,44L107,47L109,44L109,37L112,31L115,33L115,42L119,44L120,50L125,52L127,51L129,53L131,54L132,52L135,54L137,54L139,50L140,51L141,50L143,47L143,33L140,33L138,36L137,33L135,32L132,33L131,29L129,28L129,24L126,22L125,18L126,17L125,16L125,14L126,10L127,6L130,6L135,8L137,9L136,11L139,14L138,16L140,18L140,21L141,15L145,6Z","c":[133,48]},"Córdoba":{"d":"M147,151L148,150L149,152L153,152L153,153L163,155L163,157L165,158L165,159L167,159L166,163L167,165L173,165L173,167L178,172L173,189L172,191L173,196L172,199L175,202L177,206L177,208L176,209L177,210L178,211L179,216L176,218L162,242L154,242L154,254L128,254L128,219L130,216L132,207L131,202L127,203L126,198L120,194L118,194L118,178L123,160L127,159L131,155L130,150L141,148L145,149L146,151L147,151Z","c":[148,199]},"Buenos Aires":{"d":"M202,221L205,224L208,226L209,227L211,228L211,229L213,228L214,230L217,230L217,231L221,232L226,236L229,235L231,236L231,239L228,243L229,245L228,248L229,248L231,247L233,249L238,251L243,255L248,259L249,263L246,268L245,273L249,279L252,280L255,279L256,290L249,302L244,309L243,314L238,318L231,321L219,325L193,331L178,331L174,330L173,327L169,327L169,328L170,328L171,331L170,334L172,336L171,336L173,337L175,338L174,339L173,337L171,337L172,338L172,339L173,338L175,340L174,347L170,348L170,354L168,356L169,359L171,361L171,360L173,361L173,363L171,367L165,370L163,370L161,366L157,364L154,364L154,242L180,242L191,228L192,227L193,226L197,228L199,228L199,225L202,221ZM175,333L175,334L175,333L177,333L177,334L177,333L177,336L174,334L175,333ZM175,331L175,332L173,331L175,331Z","c":[197,286]},"La Pampa":{"d":"M154,254L154,337L152,337L149,335L148,333L148,334L146,333L145,331L139,329L128,327L124,328L121,327L119,328L113,326L110,327L107,326L105,325L106,324L105,322L97,319L97,316L91,317L90,316L88,313L87,313L86,312L89,308L88,306L86,304L81,304L81,277L80,277L80,273L128,273L128,254L154,254Z","c":[123,295]},"Tierra del Fuego":{"d":"M93,637L92,637L91,637L93,637ZM128,632L126,635L126,636L124,638L123,637L119,638L119,637L115,637L115,638L110,639L108,640L95,636L89,637L81,635L80,635L80,636L76,636L77,636L75,637L75,594L80,599L81,603L80,601L79,601L76,603L76,605L79,606L82,607L85,612L89,616L88,617L89,616L91,617L91,618L97,622L104,625L108,629L118,632L122,633L126,632L126,632L128,632ZM148,634L147,635L144,635L142,636L141,635L138,637L138,635L136,637L134,637L135,637L135,636L134,636L135,635L137,635L137,634L139,635L139,634L139,635L140,633L143,634L143,634L143,634L144,634L144,635L148,634Z","c":[346,1168]}}};
+  const val={};RANK.forEach(([n,v])=>val[n]=v);
+  const col=v=>{if(v>=0)return v>5?'#ff5a1f':'#ff8a5c';const t=Math.min(1,-v/19);const a=[227,229,233],b=[11,13,16];return 'rgb('+a.map((c,i)=>Math.round(c+(b[i]-c)*t)).join(',')+')'};
+  const s=el('svg',{viewBox:`-170 -6 ${M.W+330} ${M.H+44}`,width:'100%',height:'100%',role:'img','aria-label':'Mapa de la variación del empleo por provincia'});
+  const PE={};document.getElementById('map').appendChild(s);
+  Object.entries(M.p).forEach(([n,o])=>{const v=val[n];const p=el('path',{d:o.d,fill:col(v),stroke:'#fafafa','stroke-width':1.2,'stroke-linejoin':'round'});
+    p.appendChild(el('title',{},n+': '+fmt(v)+'%'));s.appendChild(p);PE[n]=p});
+  const c=M.p.CABA.c;s.appendChild(el('circle',{cx:c[0],cy:c[1],r:5,fill:col(val.CABA),stroke:'#0b0d10','stroke-width':1}));
+  [['Neuquén',-40,-12,'end'],['Río Negro',-40,28,'end'],['Formosa',48,-18,'start'],['Tierra del Fuego',24,10,'start']].forEach(([n,dx,dy,an])=>{const nums=(M.p[n].d.match(/-?\d+/g)||[]).map(Number),xs=nums.filter((_,i)=>i%2==0),ys=nums.filter((_,i)=>i%2==1),cx=(Math.min(...xs)+Math.max(...xs))/2,cy=(Math.min(...ys)+Math.max(...ys))/2,o={c:[cx,cy]},x=cx+dx,y=cy+dy;
+    s.appendChild(el('line',{x1:o.c[0],y1:o.c[1],x2:x+(an==='end'?4:-4),y2:y-4,stroke:'#0b0d10','stroke-width':1}));
+    s.appendChild(el('text',{x,y,'text-anchor':an,'font-size':15,'font-weight':800,fill:'#0b0d10'},n+' '+(val[n]>0?'+':'')+fmt(val[n])+'%'))});
+  document.getElementById('legend').innerHTML='<div style="display:flex;height:16px;border-radius:3px;overflow:hidden;width:420px">'+[-19,-15,-10,-5,-1,2,8].map(v=>'<div style="flex:1;background:'+col(v)+'"></div>').join('')+'</div>'+
+   '<div style="display:flex;justify-content:space-between;width:420px;font-size:13px;color:#5d636d;margin-top:4px"><span>−19% (pierde más)</span><span>0</span><span>+11% (gana)</span></div>';
+})();
+
+/* Navegación */
+const slides=[...document.querySelectorAll('.slide')],stage=document.getElementById('stage');let cur=0;
+function show(i){cur=Math.max(0,Math.min(slides.length-1,i));slides.forEach((s,k)=>s.classList.toggle('on',k===cur));
+  document.getElementById('ctr').textContent=(cur+1)+' / '+slides.length;document.getElementById('bar').style.width=((cur+1)/slides.length*100)+'%';
+  history.replaceState(null,'','#'+(cur+1));}
+function fit(){const k=Math.min(innerWidth/1280,(innerHeight-8)/720);stage.style.transform=`translate(-50%,-50%) scale(${k})`}
+addEventListener('resize',fit);fit();
+addEventListener('keydown',e=>{if(e.target.isContentEditable)return;
+  if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();show(cur+1)}
+  else if(['ArrowLeft','PageUp'].includes(e.key)){show(cur-1)}
+  else if(e.key==='Home')show(0);else if(e.key==='End')show(slides.length-1);
+  else if(e.key==='f'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
+document.getElementById('next').onclick=()=>show(cur+1);document.getElementById('prev').onclick=()=>show(cur-1);
+let tx=null;addEventListener('touchstart',e=>tx=e.touches[0].clientX);addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)show(cur+(d<0?1:-1));tx=null});
+show((parseInt(location.hash.slice(1))||1)-1);
+</script>
+</body>
+</html>
