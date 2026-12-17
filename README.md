@@ -85,4 +85,4 @@ Cada fuente mantiene su propia licencia/términos de uso (ver [`fuentes.md`](fue
 
 ## Autoría
 
-Trabajo realizado por [completar nombre]. Análisis, interpretación y conclusiones propias.
+Trabajo realizado por Nazareno David Susunday. Análisis, interpretación y conclusiones propias.
